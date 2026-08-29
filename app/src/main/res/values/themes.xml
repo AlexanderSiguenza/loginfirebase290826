@@ -1,0 +1,8 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Cambia Material3 a MaterialComponents -->
+    <style name="Base.Theme.LoginFirebase290826" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <!-- Puedes agregar aquí personalizaciones de color si lo deseas -->
+    </style>
+
+    <style name="Theme.LoginFirebase290826" parent="Base.Theme.LoginFirebase290826" />
+</resources>

@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">LoginFirebase290826</string>
+    <string name="bienvenido_a_mainactivity">¡Bienvenido a MainActivity!</string>
+    <string name="opci_n_2">Opción 2</string>
+    <string name="cerrar_sesi_n">Cerrar sesión</string>
+    <string name="opci_n_1">Opción 1</string>
+</resources>
